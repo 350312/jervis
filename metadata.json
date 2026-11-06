@@ -1,0 +1,11 @@
+{
+  "name": "Jervis Voice Assistant",
+  "description": "Interactive AI voice assistant ported from Jervis Python app, featuring speech recognition, voice synthesis, web actions, music library playback, and reactive HUD visuals.",
+  "permissions": [
+    "microphone"
+  ],
+  "capabilities": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
